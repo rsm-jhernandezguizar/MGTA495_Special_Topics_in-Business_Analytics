@@ -1,7 +1,13 @@
 ---
-title: "Juan's Resume"
+title: "Résumé"
+toc: false
+search: false
+format:
+  html:
+    include-in-header:
+      text: |
+        <link rel="canonical" href="https://rsm-jhernandezguizar.github.io/Resume.html">
+        <meta http-equiv="refresh" content="0; url=https://rsm-jhernandezguizar.github.io/Resume.html">
 ---
 
-_Last updated: 2025-29-12_
-
-{{< pdf resume_files/251229_JHG_Resume.pdf width=100% height=800 >}}
+[Continue to my current résumé](https://rsm-jhernandezguizar.github.io/Resume.html) on my professional portfolio.
