@@ -1,7 +1,9 @@
 ---
-title: "Juan's Resume"
+title: "Juan’s Résumé"
 ---
 
-_Last updated: 2025-29-12_
+This site preserves my graduate coursework at UC San Diego. I keep my current résumé on my [professional portfolio](https://rsm-jhernandezguizar.github.io/).
 
-{{< pdf resume_files/251229_JHG_Resume.pdf width=100% height=800 >}}
+::: {.d-flex .flex-wrap .gap-2}
+[View my current résumé](https://rsm-jhernandezguizar.github.io/Resume.html){.btn .btn-primary .me-2 .mb-2}  [Open the one-page PDF](https://rsm-jhernandezguizar.github.io/resume_files/Juan_Hernandez_Guizar_Resume.pdf){.btn .btn-outline-primary .mb-2}
+:::
